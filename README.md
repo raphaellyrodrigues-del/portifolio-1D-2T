@@ -1,1 +1,1 @@
-# portifolio-1D-2T
+projeto do desenvolido no colegio eatadual dr gastao vidigal na trurma do 1 d . o objrtivo desse potifolio e explicar a funcao de cada ctigo dp htmi, css e js as imagens , audios e videos usandos nessse tranralho , fora retorados 
